@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "448121168542",
+    "firebase_url": "https://fireapp-f1eaa.firebaseio.com",
+    "project_id": "fireapp-f1eaa",
+    "storage_bucket": "fireapp-f1eaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448121168542:android:ef4bdf7e8b0c1c3c88d18f",
+        "android_client_info": {
+          "package_name": "com.eldersense.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC16kwpelnmdUBNVV2bSCyCSDEcQhdgJZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448121168542:android:66fa35fd8bf10431",
+        "android_client_info": {
+          "package_name": "com.example.fireapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC16kwpelnmdUBNVV2bSCyCSDEcQhdgJZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

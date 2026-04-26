@@ -1,0 +1,66 @@
+name: eldersense
+description: >-
+  ElderSense — An elderly monitoring companion app with SOS, fall detection,
+  voice triggers, and activity tracking. Built with Flutter + Riverpod + Firebase.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Backend
+  supabase_flutter: ^2.8.0
+  firebase_core: ^3.0.0
+  firebase_messaging: ^15.0.0
+
+  # Routing
+  go_router: ^14.1.4
+
+  # Sensors & device features
+  sensors_plus: ^5.0.1
+  geolocator: ^12.0.0
+  permission_handler: ^11.3.1
+
+  # Voice / speech recognition
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.0.2
+
+  # Utilities
+  equatable: ^2.0.5
+  intl: 0.20.2
+  logger: ^2.3.0
+  uuid: ^4.4.0
+  connectivity_plus: ^6.0.3
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.2.3
+
+  # Background work
+  workmanager: ^0.9.0
+
+  # Notifications
+  flutter_local_notifications: ^17.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.11
+  riverpod_generator: ^2.4.0
+  custom_lint: ^0.6.4
+  riverpod_lint: ^2.3.10
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
